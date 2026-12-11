@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PdfToDwg.Application\PdfToDwg.Application.csproj" />
+    <ProjectReference Include="..\PdfToDwg.Domain\PdfToDwg.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="FileHandling\" />
+    <Folder Include="PdfClassification\" />
+    <Folder Include="PdfProcessing\" />
+  </ItemGroup>
+
+</Project>

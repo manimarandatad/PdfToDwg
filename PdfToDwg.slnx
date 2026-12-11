@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PdfToDwg.Application/PdfToDwg.Application.csproj" />
+  <Project Path="PdfToDwg.Desktop/PdfToDwg.Desktop.csproj" />
+  <Project Path="PdfToDwg.Domain/PdfToDwg.Domain.csproj" />
+  <Project Path="PdfToDwg.Infrastrucutre/PdfToDwg.Infrastructure.csproj" />
+</Solution>
